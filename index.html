@@ -71,7 +71,7 @@
         EJS_core = "nes";
         var TITULO = "Dr.Mario"; // texto mientras carga
         EJS_gameName = "Mi Juego NES";
-        EJS_gameUrl = new URL("juego.nes", window.location.href).href;
+        EJS_gameUrl = new URL("rom/juego.nes", window.location.href).href;
         // Apple exige un toque para activar el audio; Android arranca como antes
         EJS_startOnLoaded = !esApple;
         EJS_threads = false;
